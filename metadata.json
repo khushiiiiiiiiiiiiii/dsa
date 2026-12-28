@@ -1,0 +1,6 @@
+{
+  "name": "Six Eyes DSA",
+  "description": "An interactive Gojo-inspired competitive coding study sanctuary covering all 20 syllabus sessions with step-by-step algorithm visualizers, beginner-friendly Python explanations, practice questions, and interview drills.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
